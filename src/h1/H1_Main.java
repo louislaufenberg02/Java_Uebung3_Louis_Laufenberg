@@ -5,7 +5,7 @@ public class H1_Main {
 		
 		double guthaben = -5, monEingang = 3;
 		int rating = 10;
-		boolean warnhinweis, negativ;
+		boolean warnhinweis = false, negativ = false;
 		
 		if(guthaben < 0) {
 			negativ = true;

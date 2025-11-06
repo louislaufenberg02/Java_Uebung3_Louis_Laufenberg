@@ -20,6 +20,9 @@ public class H3_main {
 		if(fix >= max) {
 			istVoll = true;
 		}
+		else {
+			istVoll = false;
+		}
 		
 		System.out.println("istVoll: " + istVoll);
 		System.out.println("max: " + max);
